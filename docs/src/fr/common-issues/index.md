@@ -254,6 +254,12 @@ Une autre animation empêche l'œil de bouger.
 
 - Pour corriger le problème : vérifiez les composants [Animation Tracking Control](https://creators.vrchat.com/avatars/state-behaviors/#animator-tracking-control) qui peuvent définir `Eyes & Eyelids`, l'état `Tracking` et/ou ajoutez un par un chaque avatar modulaire ou composant vrcfury afin d'identifier celui qui cause le problème.
 
+Tout à l'air dans l'ordre mais ça casse quand j'utilises Avatar Pose System
+
+- Les options par défaut d'Avatar pose system focus sur les os reseigné dans l'avatar descriptor, pour changer ce comportement veuillez selectionner `Rig` dans la section `Eye Bone Source` du composant d'avatar pose system
+
+![AvatarPoseSystemEyeBoneSource](/src/img/AvatarPoseSystemEyeBoneSource.png)
+
 ## Le script Patcher génère des erreurs rouges.
 
 Il s'agit d'un problème courant sur certains ordinateurs dont la langue est différente de l'anglais.

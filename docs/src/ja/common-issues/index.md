@@ -254,6 +254,12 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 - 修正方法： [Animation Tracking Control](https://creators.vrchat.com/avatars/state-behaviors/#animator-tracking-control) コンポーネントで `Eyes & Eyelids` が `Tracking` 状態に設定されていないか確認してください。
   その後、Modular Avatar や VRCFury のコンポーネントを1つずつ追加し、どれが問題を引き起こしているか特定します。
 
+すべて正常に動作しているように見えますが、Avatar Pose Systemを無効にすると正常に動作します。
+
+- Avatar Pose Systemのデフォルト設定では、Avatar Descriptorコンポーネントに設定されているボーンが使用されます。この動作を変更するには、Avatar Pose Systemコンポーネントの「Eye Bone Source」セクションで「Rig」を選択してください。
+
+![AvatarPoseSystemEyeBoneSource](/src/img/AvatarPoseSystemEyeBoneSource.png)
+
 ## パッチャースクリプトで赤いエラーが表示される
 
 これは、OS の言語設定が英語以外になっている一部の環境でよく発生する問題です。

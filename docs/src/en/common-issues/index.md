@@ -254,6 +254,14 @@ Another animation is preventing the eye from moving
 
 - To fix: Check for [Animation Tracking Control](https://creators.vrchat.com/avatars/state-behaviors/#animator-tracking-control) components that may set the `Eyes & Eyelids` the `Tracking` state, and/or add-in one by one every modular avatar or vrcfury component to identify which one is causing the issue.
 
+Everything seems fine but things work when I remove avatar pose system
+
+- Avatar pose system's default settings focus on the avatar's descriptor component, to change it please select `Rig` on the `Eye Bone Source` section of avatar pose system's component
+
+![AvatarPoseSystemEyeBoneSource](/src/img/AvatarPoseSystemEyeBoneSource.png)
+
+
+
 ## Patcher script creates red errors
 
 This is a commun issue on some computers with their language set to something different than English.
