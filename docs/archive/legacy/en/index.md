@@ -11,10 +11,10 @@ hero:
   actions:
     - theme: brand
       text: Setup
-      link: /latest/setup
+      link: /legacy/setup
     - theme: alt
       text: Apply to custom avatar
-      link: /latest/customisation/apply-to-custom-avatar
+      link: /legacy/customisation/apply-to-custom-avatar
 
 features:
   - title: Going beyond industry standards

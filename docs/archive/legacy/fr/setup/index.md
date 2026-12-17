@@ -14,7 +14,7 @@ Une fois l'avatar acheté téléchargez-la sur Booth.
 
 Si la version spécifique de l'add-on n'est plus disponible, veuillez me contacter via les messages privés de Booth en cliquant sur l'icone de lettre sur [ma page Booth](https://hashedits.booth.pm/)
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)
 
 Je ferai de mon mieux pour fournir une mise à jour afin de maintenir la compatibilité le plus vite possible.
 
@@ -40,19 +40,19 @@ Cliquez sur `Import` sur la fenêtre qui s'affiche.
 
 - Allez en haut de votre fenêtre Unity et cliquez sur `Tools`->`Hash`->`AvatarName`
 
-![PatchingWindow](/archive/latest/img/SummonPatchingWindow.png)
+![PatchingWindow](/archive/legacy/img/SummonPatchingWindow.png)
 
 > Certains auront plusieurs options pour différents prefab, vous êtes libre de choisir celle que vous voulez ou de toutes les sélectionner
 
 - Cliquez sur le bouton `Patch` dans la fenêtre qui s'ouvre.
 
-![alt text](/archive/latest/img/PatcherWindow.png)
+![alt text](/archive/legacy/img/PatcherWindow.png)
 
 ## Placez le prefab dans votre scène.
 
 - Ouvrez le dossier `Assets`/`Hash's_Things`/`AvatarName`/`prefab`.
 
-![PrefabSelection](/archive/latest/img/PrefabSelection.png)
+![PrefabSelection](/archive/legacy/img/PrefabSelection.png)
 
 - Glissez-déposez le prefab que vous souhaitez utiliser dans votre scène.
 

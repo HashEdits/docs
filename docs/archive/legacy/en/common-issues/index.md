@@ -4,7 +4,7 @@
 
 If the specific avatar package version is not available anymore please contact me trough Booth DMs By clicking the mail icon on [my Booth page](https://hashedits.booth.pm/)
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)
 
 I will try my best to provide an update to retain compatibility as fast as possible
 
@@ -18,9 +18,9 @@ First you'll need to find your main FBX file that contains the head of your mode
 To do so:
 
 - Select it in your scene hierarchy by left clicking on it:
-  ![UnitySelectPrefab](/archive/latest/img/UnitySelectPrefab.png)
+  ![UnitySelectPrefab](/archive/legacy/img/UnitySelectPrefab.png)
 - Go to the inspector tab (By default on the left hand side)
-  ![UnityInspectorTab](/archive/latest/img/UnityInspectorTab.png)
+  ![UnityInspectorTab](/archive/legacy/img/UnityInspectorTab.png)
 - Click on the avatar armature component (the little green icon of a person)
 
 - This will reveal the file in the unity file explorer
@@ -53,18 +53,18 @@ To do so:
 - Click `Import`
 - Click `FBX`
 
-  ![BlenderFBXImport](/archive/latest/img/BlenderFBXImport.png)
+  ![BlenderFBXImport](/archive/legacy/img/BlenderFBXImport.png)
 
 - Select where your custom model is located at
 
-  ![BlenderImportFBXFile](/archive/latest/img/BlenderImportFBXFile.png)
+  ![BlenderImportFBXFile](/archive/legacy/img/BlenderImportFBXFile.png)
 
 - Press the `Import FBX` button at the bottom left of the window
 
 Your custom model should now be into Blender!
 Feel free to save it somewhere safe by pressing `Ctrl`+`S` to save your progress
 
-![CustomFBXImported](/archive/latest/img/BlenderCustomFBXImported.png)
+![CustomFBXImported](/archive/legacy/img/BlenderCustomFBXImported.png)
 
 ### Generate a mix of your blendshapes
 
@@ -76,38 +76,38 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Search `Editor Patcher` and click the `+` icon to it to your repositories
 
-![AddEditorPatcher](/archive/latest/img/AddEditorPatcher.png)
+![AddEditorPatcher](/archive/legacy/img/AddEditorPatcher.png)
 
 - Select your face mesh on your avatar (It's called `Body` Here)
 
-![SelectFaceMesh](/archive/latest/img/SelectFaceMesh.png)
+![SelectFaceMesh](/archive/legacy/img/SelectFaceMesh.png)
 
 - Develop the `Blendshapes` section
 
 - Press the little `0` next to the search bar to only show the blendshapes that are non zero
 
-![CustomShapeMixUnity](/archive/latest/img/CustomShapeMixUnity.png)
+![CustomShapeMixUnity](/archive/legacy/img/CustomShapeMixUnity.png)
 
 - Select your face mesh in Blender by simply clicking on it in the viewport
 
-- To select the value in blender go to the data properties tab (3 green dots linked together) ![DataPropertiesIcon](/archive/latest/img/DataPropertiesIcon.png)
+- To select the value in blender go to the data properties tab (3 green dots linked together) ![DataPropertiesIcon](/archive/legacy/img/DataPropertiesIcon.png)
 
 - Develop the ShapeKeys menu
 - Click the search arrow right above the `Relative` checkbox
 
-  ![ShapeKeyMenu](/archive/latest/img/ShapeKeyMenu.png)
+  ![ShapeKeyMenu](/archive/legacy/img/ShapeKeyMenu.png)
 
 - Search for the same blendshapes you have customized on Unity (in my case here it's `browDownAngryRight` & `browDownAngryLeft`)
 
 - Set them to the same values (be careful blender shapekeys are 0→1 where unity is 0→100)
 
-  ![ShapeKeysMenuBlendShapesSet](/archive/latest/img/ShapeKeysMenuBlendShapesSet.png)
+  ![ShapeKeysMenuBlendShapesSet](/archive/legacy/img/ShapeKeysMenuBlendShapesSet.png)
 
 - Click the little down arrow bellow the `-` button
 
 - Click `New Shape from Mix`
 
-  ![ShapeKeyMenuMix](/archive/latest/img/ShapeKeyMenuMix.png)
+  ![ShapeKeyMenuMix](/archive/legacy/img/ShapeKeyMenuMix.png)
 
 - Press the little `X` near the search bar and scroll at the bottom of the list to reset your search
 
@@ -115,7 +115,7 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Scroll down at the Copy the name of your shapekey mix (you can double click the name to select the text) (in my case it's `Key 241`)
 
-  ![ShapeKeyMixCreated](/archive/latest/img/ShapeKeyMixCreated.png)
+  ![ShapeKeyMixCreated](/archive/legacy/img/ShapeKeyMixCreated.png)
 
 ### Applying the fix
 
@@ -123,17 +123,17 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Click the Y- Gizmo or press `Numpad 1` to make the avatar face forward
 
-  ![Y-Gizmo](/archive/latest/img/Y-Gizmo.png)
+  ![Y-Gizmo](/archive/legacy/img/Y-Gizmo.png)
 
 - Go into edit mode by pressing `Tab` while having your mouse over the viewpoint
 
 - Click the Xray Mode button at the top right corner of your viewpoint
 
-  ![XrayMode](/archive/latest/img/XrayMode.png)
+  ![XrayMode](/archive/legacy/img/XrayMode.png)
 
 - Select Roughly the right side of your face
 
-![RightSideSelection.png](/archive/latest/img/RightSideSelection.png)
+![RightSideSelection.png](/archive/legacy/img/RightSideSelection.png)
 
 - Select the `EyeClosedRight` ShapeKey
 
@@ -141,11 +141,11 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Select `Blend from Shape`
 
-  ![BlendFromShape](/archive/latest/img/BlendFromShape.png)
+  ![BlendFromShape](/archive/legacy/img/BlendFromShape.png)
 
 - Click the little arrow to develop the Blend from Shape menu
 
-  ![BlendFromShapeMenu](/archive/latest/img/BlendFromShapeMenu.png)
+  ![BlendFromShapeMenu](/archive/legacy/img/BlendFromShapeMenu.png)
 
 - Paste the name of your custom mix (`Key 241` for me)
 
@@ -153,7 +153,7 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Set a weight of `-1`
 
-  ![BlendFromShapeCompleted](/archive/latest/img/BlendFromShapeCompleted.png)
+  ![BlendFromShapeCompleted](/archive/legacy/img/BlendFromShapeCompleted.png)
 
   > This is what it should look like
 
@@ -161,7 +161,7 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Roughly select the Left side of your face
 
-  ![LeftSideSelection](/archive/latest/img/LeftSideSelction.png)
+  ![LeftSideSelection](/archive/legacy/img/LeftSideSelction.png)
 
 - Reproduce the process with selecting `EyeClosedLeft`
 
@@ -172,7 +172,7 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 - Click `Export`
 - Click `FBX`
 
-![BlenderFBXExport](/archive/latest/img/BlenderFBXExport.png)
+![BlenderFBXExport](/archive/legacy/img/BlenderFBXExport.png)
 
 - Select where your custom model is located at
 
@@ -186,11 +186,11 @@ Back in unity take note of your blendshape mix and reproduce it in blender
 
 - Take note of the Convert Units scaling (Here it's `1M/Unit` but it can also be `1cm/Unit`)
 
-![UnityImportScale](/archive/latest/img/UnityImportScale.png)
+![UnityImportScale](/archive/legacy/img/UnityImportScale.png)
 
 - In the Blender Export window take the appropriate export scaling `1M/Unit = FBX All` & `1cm/Unit = All Local`
 
-![BlenderApplyScaling](/archive/latest/img/BlenderApplyScaling.png)
+![BlenderApplyScaling](/archive/legacy/img/BlenderApplyScaling.png)
 
 - Press `Export FBX`
 
@@ -249,13 +249,13 @@ However you can fix it yourself by following the following steps:
 
 - Go to VRCFT's tracking settings tab (little pen icon on the left side of the app)
 
-![VRCFTTrackingSettingsFind](/archive/latest/img/VRCFTTrackingSettingsFind.png)
+![VRCFTTrackingSettingsFind](/archive/legacy/img/VRCFTTrackingSettingsFind.png)
 
 - Then enable `Parameter Adjustment` by clicking the toggle and developp the list by clicking on the little arrow to the right
 
-![VRCFTTRackingSettingsEnable](/archive/latest/img/VRCFTTRackingSettingsEnable.png)
+![VRCFTTRackingSettingsEnable](/archive/legacy/img/VRCFTTRackingSettingsEnable.png)
 
 
 - Finally slide the bit of the `Nose Sneer` slider closer to 0 up until your face's back to a resting expression
 
-![VRCFTTRackingSettingsNoseSneerDeadZone](/archive/latest/img/VRCFTTRackingSettingsNoseSneerDeadZone.png)
+![VRCFTTRackingSettingsNoseSneerDeadZone](/archive/legacy/img/VRCFTTRackingSettingsNoseSneerDeadZone.png)

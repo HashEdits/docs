@@ -4,7 +4,7 @@
 
 該当するアバターパッケージのバージョンがすでに利用できない場合は、[私の Booth ページ](https://hashedits.booth.pm/) にあるメールアイコンをクリックして、Booth の DM からご連絡ください。
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)
 
 可能な限り早く互換性を維持するためのアップデートを提供できるよう努めます。
 
@@ -18,9 +18,9 @@
 手順は以下の通りです：
 
 - シーン階層で対象を左クリックして選択します
-  ![UnitySelectPrefab](/archive/latest/img/UnitySelectPrefab.png)
+  ![UnitySelectPrefab](/archive/legacy/img/UnitySelectPrefab.png)
 - インスペクタータブを開きます（デフォルトでは左側）
-  ![UnityInspectorTab](/archive/latest/img/UnityInspectorTab.png)
+  ![UnityInspectorTab](/archive/legacy/img/UnityInspectorTab.png)
 - アバターのアーマチュアコンポーネント（緑色の人型アイコン）をクリックします
 
 - Unity のファイルエクスプローラー上で該当ファイルが表示されます
@@ -53,18 +53,18 @@
 - `Import` をクリックします
 - `FBX` をクリックします
 
-  ![BlenderFBXImport](/archive/latest/img/BlenderFBXImport.png)
+  ![BlenderFBXImport](/archive/legacy/img/BlenderFBXImport.png)
 
 - カスタムモデルの保存場所を選択します
 
-  ![BlenderImportFBXFile](/archive/latest/img/BlenderImportFBXFile.png)
+  ![BlenderImportFBXFile](/archive/legacy/img/BlenderImportFBXFile.png)
 
 - ウィンドウ左下の `Import FBX` ボタンをクリックします
 
 これでカスタムモデルが Blender に読み込まれます。
 `Ctrl` + `S` を押して、安全な場所に保存しておくことをおすすめします。
 
-![CustomFBXImported](/archive/latest/img/BlenderCustomFBXImported.png)
+![CustomFBXImported](/archive/legacy/img/BlenderCustomFBXImported.png)
 
 ### ブレンドシェイプのミックスを生成する
 
@@ -76,38 +76,38 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - `Editor Patcher` を検索し、`+` アイコンをクリックしてリポジトリに追加します
 
-![AddEditorPatcher](/archive/latest/img/AddEditorPatcher.png)
+![AddEditorPatcher](/archive/legacy/img/AddEditorPatcher.png)
 
 - アバターのフェイスメッシュを選択します（ここでは `Body` という名前です）
 
-![SelectFaceMesh](/archive/latest/img/SelectFaceMesh.png)
+![SelectFaceMesh](/archive/legacy/img/SelectFaceMesh.png)
 
 - `Blendshapes` セクションを展開します
 
 - 検索バー横の小さな `0` をクリックして、値が 0 以外のブレンドシェイプのみ表示します
 
-![CustomShapeMixUnity](/archive/latest/img/CustomShapeMixUnity.png)
+![CustomShapeMixUnity](/archive/legacy/img/CustomShapeMixUnity.png)
 
 - Blender でフェイスメッシュをクリックして選択します
 
-- データプロパティタブ（緑の点が3つつながったアイコン）を開きます ![DataPropertiesIcon](/archive/latest/img/DataPropertiesIcon.png)
+- データプロパティタブ（緑の点が3つつながったアイコン）を開きます ![DataPropertiesIcon](/archive/legacy/img/DataPropertiesIcon.png)
 
 - `ShapeKeys` メニューを展開します
 - `Relative` チェックボックスの上にある検索矢印をクリックします
 
-  ![ShapeKeyMenu](/archive/latest/img/ShapeKeyMenu.png)
+  ![ShapeKeyMenu](/archive/legacy/img/ShapeKeyMenu.png)
 
 - Unity で調整したのと同じブレンドシェイプを検索します（この例では `browDownAngryRight` と `browDownAngryLeft`）
 
 - 同じ値を設定します  ※ Blender のシェイプキーは 0〜1、Unity は 0〜100 なので注意してください
 
-  ![ShapeKeysMenuBlendShapesSet](/archive/latest/img/ShapeKeysMenuBlendShapesSet.png)
+  ![ShapeKeysMenuBlendShapesSet](/archive/legacy/img/ShapeKeysMenuBlendShapesSet.png)
 
 - `-` ボタンの下にある小さな下向き矢印をクリックします
 
 - `New Shape from Mix` をクリックします
 
-  ![ShapeKeyMenuMix](/archive/latest/img/ShapeKeyMenuMix.png)
+  ![ShapeKeyMenuMix](/archive/legacy/img/ShapeKeyMenuMix.png)
 
 - 検索バー横の小さな `X` をクリックして検索をリセットし、リストの一番下までスクロールします
 
@@ -115,7 +115,7 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - 作成されたシェイプキーミックスの名前をコピーします（名前をダブルクリックすると選択できます。例：`Key 241`）
 
-  ![ShapeKeyMixCreated](/archive/latest/img/ShapeKeyMixCreated.png)
+  ![ShapeKeyMixCreated](/archive/legacy/img/ShapeKeyMixCreated.png)
 
 ### 修正を適用する
 
@@ -123,17 +123,17 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - Y 軸ギズモをクリック、または `Numpad 1` を押してアバターを正面向きにします
 
-  ![Y-Gizmo](/archive/latest/img/Y-Gizmo.png)
+  ![Y-Gizmo](/archive/legacy/img/Y-Gizmo.png)
 
 - ビューポート上にマウスを置いた状態で `Tab` を押し、編集モードに入ります
 
 - ビューポート右上の X-Ray モードを有効にします
 
-  ![XrayMode](/archive/latest/img/XrayMode.png)
+  ![XrayMode](/archive/legacy/img/XrayMode.png)
 
 - 顔の右側を大まかに選択します
 
-![RightSideSelection.png](/archive/latest/img/RightSideSelection.png)
+![RightSideSelection.png](/archive/legacy/img/RightSideSelection.png)
 
 - `EyeClosedRight` のシェイプキーを選択します
 
@@ -141,11 +141,11 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - `Blend from Shape` を選択します
 
-  ![BlendFromShape](/archive/latest/img/BlendFromShape.png)
+  ![BlendFromShape](/archive/legacy/img/BlendFromShape.png)
 
 - 小さな矢印をクリックして `Blend from Shape` メニューを展開します
 
-  ![BlendFromShapeMenu](/archive/latest/img/BlendFromShapeMenu.png)
+  ![BlendFromShapeMenu](/archive/legacy/img/BlendFromShapeMenu.png)
 
 - カスタムミックスの名前（例：`Key 241`）を貼り付けます
 
@@ -153,7 +153,7 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - ウェイトを `-1` に設定します
 
-  ![BlendFromShapeCompleted](/archive/latest/img/BlendFromShapeCompleted.png)
+  ![BlendFromShapeCompleted](/archive/legacy/img/BlendFromShapeCompleted.png)
 
   > 正しく設定されている場合、このような状態になります
 
@@ -161,7 +161,7 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - 顔の左側を大まかに選択します
 
-  ![LeftSideSelection](/archive/latest/img/LeftSideSelction.png)
+  ![LeftSideSelection](/archive/legacy/img/LeftSideSelction.png)
 
 - 同様の手順で `EyeClosedLeft` にも適用します
 
@@ -172,7 +172,7 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 - `Export` をクリックします
 - `FBX` をクリックします
 
-![BlenderFBXExport](/archive/latest/img/BlenderFBXExport.png)
+![BlenderFBXExport](/archive/legacy/img/BlenderFBXExport.png)
 
 - カスタムモデルの保存場所を選択します
 
@@ -186,11 +186,11 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - `Convert Units` のスケーリングを確認します（例：`1M/Unit` または `1cm/Unit`）
 
-![UnityImportScale](/archive/latest/img/UnityImportScale.png)
+![UnityImportScale](/archive/legacy/img/UnityImportScale.png)
 
 - Blender のエクスポート設定で、対応するスケーリングを選択します `1M/Unit = FBX All` & `1cm/Unit = All Local`
 
-![BlenderApplyScaling](/archive/latest/img/BlenderApplyScaling.png)
+![BlenderApplyScaling](/archive/legacy/img/BlenderApplyScaling.png)
 
 - `Export FBX` をクリックします
 
@@ -249,12 +249,12 @@ Unity に戻り、現在使用しているブレンドシェイプの組み合�
 
 - VRCFT の Tracking Settings タブ（アプリ左側にあるペンのアイコン）を開きます
 
-![VRCFTTrackingSettingsFind](/archive/latest/img/VRCFTTrackingSettingsFind.png)
+![VRCFTTrackingSettingsFind](/archive/legacy/img/VRCFTTrackingSettingsFind.png)
 
 - `Parameter Adjustment` を有効にし、右側の小さな矢印をクリックしてリストを展開します
 
-![VRCFTTRackingSettingsEnable](/archive/latest/img/VRCFTTRackingSettingsEnable.png)
+![VRCFTTRackingSettingsEnable](/archive/legacy/img/VRCFTTRackingSettingsEnable.png)
 
 - `Nose Sneer` のスライダーを 0 に近づける方向へ調整し、顔が自然な無表情になるまで値を下げます
 
-![VRCFTTRackingSettingsNoseSneerDeadZone](/archive/latest/img/VRCFTTRackingSettingsNoseSneerDeadZone.png)
+![VRCFTTRackingSettingsNoseSneerDeadZone](/archive/legacy/img/VRCFTTRackingSettingsNoseSneerDeadZone.png)

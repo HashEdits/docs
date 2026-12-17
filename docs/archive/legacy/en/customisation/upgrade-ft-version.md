@@ -5,7 +5,7 @@ Every so often I will revisit some of my face tracking add-ons to keep them up t
 ::: warning
 If you are upgrading to a native setup DO NOT CLICK `Auto-Fill Blendshapes`
 Please make sure your are using version 3.10.6 of the VRCSDK or newer & are using [VRCFT from steam](https://store.steampowered.com/app/3329480/VRCFaceTracking/)
-Please also reffer to the appropriate doccumentation [here](https://hashedits.github.io/docs/next/customisation/upgrade-ft-version.html)
+Please also reffer to the appropriate doccumentation [here](https://hashedits.github.io/docs/latest/customisation/upgrade-ft-version.html)
 :::
 
 ## Create prefabs of your avatar(s)
@@ -16,7 +16,7 @@ Drag and drop your avatar(s) in your unity file explorer and click `Create Origi
 
 Right click on your prefab, click `Export Package ...` and then `Export` on the new window that appears
 
-![PatchingWindow](/archive/latest/img/ExportAsUnityPackage.gif)
+![PatchingWindow](/archive/legacy/img/ExportAsUnityPackage.gif)
 
 ## Delete the fbx
 
@@ -34,13 +34,13 @@ Drag and drop the UnityPackage file you've downloaded from Booth or Kofi above y
 
 - Go at the top of your Unity window and click on `Tools`->`Hash`->`AvatarName`
 
-![PatchingWindow](/archive/latest/img/SummonPatchingWindow.png)
+![PatchingWindow](/archive/legacy/img/SummonPatchingWindow.png)
 
 > Some will have multiple options for different prefabs, you're free to do the one you want or all of them
 
 - Click the `Patch` button on the window that opens
 
-![alt text](/archive/latest/img/PatcherWindow.png)
+![alt text](/archive/legacy/img/PatcherWindow.png)
 
 ## Make sure you are using the same animation controllers as the base FT prefab
 

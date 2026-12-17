@@ -11,10 +11,10 @@ hero:
   actions:
     - theme: brand
       text: Instalation
-      link: /fr/latest/setup
+      link: /fr/legacy/setup
     - theme: alt
       text: Appliquer à un avatar personnalisé
-      link: /fr/latest/customisation/apply-to-custom-avatar
+      link: /fr/legacy/customisation/apply-to-custom-avatar
 
 features:
   - title: Au-delà des normes de l'industrie

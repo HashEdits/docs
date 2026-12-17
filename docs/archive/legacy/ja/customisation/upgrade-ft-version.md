@@ -10,7 +10,7 @@ Unity のファイルエクスプローラーにアバターをドラッグ＆�
 
 プレハブを右クリックし、`Export Package ...` をクリックします。表示されたウィンドウで `Export` をクリックしてください。
 
-![PatchingWindow](/archive/latest/img/ExportAsUnityPackage.gif)
+![PatchingWindow](/archive/legacy/img/ExportAsUnityPackage.gif)
 
 ## FBX を削除する
 
@@ -29,13 +29,13 @@ Booth または Ko-fi からダウンロードした UnityPackage を Unity ウ�
 
 - Unity ウィンドウ上部のメニューから `Tools` -> `Hash` -> `AvatarName` をクリックします
 
-![PatchingWindow](/archive/latest/img/SummonPatchingWindow.png)
+![PatchingWindow](/archive/legacy/img/SummonPatchingWindow.png)
 
 > アバターによっては複数のプレハブ用オプションが表示される場合があります。好きなものを1つ選んでも、すべて実行しても問題ありません。
 
 - 開いたウィンドウで `Patch` ボタンをクリックします
 
-![alt text](/archive/latest/img/PatcherWindow.png)
+![alt text](/archive/legacy/img/PatcherWindow.png)
 
 ## ベースの FT プレハブと同じアニメーションコントローラーを使用していることを確認する
 

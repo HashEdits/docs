@@ -14,7 +14,7 @@ Booth でアドオンを購入した場合は、ダウンロードボタンを�
 
 該当するアバターパッケージのバージョンがすでに入手できない場合は、[私の Booth ページ](https://hashedits.booth.pm/) にあるメールアイコンをクリックして、Booth の DM からご連絡ください。
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)
 
 ## Unity を開く
 
@@ -38,19 +38,19 @@ Booth でアドオンを購入した場合は、ダウンロードボタンを�
 
 - Unity ウィンドウ上部のメニューから `Tools` -> `Hash` -> `AvatarName` をクリックします。
 
-![PatchingWindow](/archive/latest/img/SummonPatchingWindow.png)
+![PatchingWindow](/archive/legacy/img/SummonPatchingWindow.png)
 
 > アバターによっては複数のプレハブ用オプションが表示される場合があります。好きなものを1つ選んでも、すべて実行しても問題ありません。
 
 - 開いたウィンドウで `Patch` ボタンをクリックします。
 
-![alt text](/archive/latest/img/PatcherWindow.png)
+![alt text](/archive/legacy/img/PatcherWindow.png)
 
 ## プレハブをシーンに配置
 
 - `Assets` / `Hash's_Things` / `AvatarName` / `prefab` に移動します。
 
-![PrefabSelection](/archive/latest/img/PrefabSelection.png)
+![PrefabSelection](/archive/legacy/img/PrefabSelection.png)
 
 - 使用したいプレハブをシーンにドラッグ＆ドロップします。
 

@@ -13,9 +13,9 @@ First you'll need to find your main FBX file that contains the head of your mode
 To do so:
 
 - Select it in your scene hierarchy by left clicking on it:
-  ![UnitySelectPrefab](/archive/latest/img/UnitySelectPrefab.png)
+  ![UnitySelectPrefab](/archive/legacy/img/UnitySelectPrefab.png)
 - go to the inspector tab (By default on the left hand side)
-  ![UnityInspectorTab](/archive/latest/img/UnityInspectorTab.png)
+  ![UnityInspectorTab](/archive/legacy/img/UnityInspectorTab.png)
 - Click on the avatar armature component (the little green icon of a person)
 
 - This will reveal the file in the unity file explorer
@@ -48,18 +48,18 @@ To do so:
 - Click `Import`
 - Click `FBX`
 
-![BlenderFBXImport](/archive/latest/img/BlenderFBXImport.png)
+![BlenderFBXImport](/archive/legacy/img/BlenderFBXImport.png)
 
 - Select where your custom model is located at
 
-![BlenderImportFBXFile](/archive/latest/img/BlenderImportFBXFile.png)
+![BlenderImportFBXFile](/archive/legacy/img/BlenderImportFBXFile.png)
 
 - Press the `Import FBX` button at the bottom right of the window
 
 Your custom model should now be into Blender!
 Feel free to save it somewhere safe by pressing `Ctrl`+`S` to save your progress :)
 
-![CustomFBXImported](/archive/latest/img/BlenderCustomFBXImported.png)
+![CustomFBXImported](/archive/legacy/img/BlenderCustomFBXImported.png)
 
 ### Import the face tracking model
 
@@ -74,25 +74,25 @@ Same steps as before
 
 - Press the `Import FBX` button at the bottom left of the window
 
-![BlenderFTFBXImported](/archive/latest/img/BlenderFTFBXImported.png)
+![BlenderFTFBXImported](/archive/legacy/img/BlenderFTFBXImported.png)
 
 ### Matching materials
 
 - Develop what's under the armature that should be named `Armature.001` and select the face tracking head mesh (named `Body.001` most times)
 
-- Select the Materials tab ![MaterialsTabIcon](/archive/latest/img/MaterialsTabIcon.png)
+- Select the Materials tab ![MaterialsTabIcon](/archive/legacy/img/MaterialsTabIcon.png)
 
 - Click the black materials icon to change the currently selected material
 
-![BrowseMaterials](/archive/latest/img/BrowseMaterials.png)
+![BrowseMaterials](/archive/legacy/img/BrowseMaterials.png)
 
 - Select the version of the material without the `.001` at the end of its name
 
-![SelectMatWo.001](/archive/latest/img/SelectMatWo.001.png)
+![SelectMatWo.001](/archive/legacy/img/SelectMatWo.001.png)
 
 - Select the material bellow
 
-![SelectMaterialBellow](/archive/latest/img/SelectMaterialBellow.png)
+![SelectMaterialBellow](/archive/legacy/img/SelectMaterialBellow.png)
 
 - Reproduce the process for the rest of the materials
 
@@ -100,11 +100,11 @@ Same steps as before
 
 - Develop what's under the armature that should be named `Armature.001` and select the face tracking head mesh (named `Body.001` most times)
 
-- Select the modifiers tab ![ModifiersTabIcon](/archive/latest/img/ModifiersTabIcon.png)
+- Select the modifiers tab ![ModifiersTabIcon](/archive/legacy/img/ModifiersTabIcon.png)
 
 - Click the Object field
 
-![ObjectField](/archive/latest/img/ObjectField.png)
+![ObjectField](/archive/legacy/img/ObjectField.png)
 
 - Select `Armature`
 
@@ -145,7 +145,7 @@ Same steps as before
 - Click `Export`
 - Click `FBX`
 
-![BlenderFBXExport](/archive/latest/img/BlenderFBXExport.png)
+![BlenderFBXExport](/archive/legacy/img/BlenderFBXExport.png)
 
 - Select where your custom model is located at
 
@@ -159,11 +159,11 @@ Same steps as before
 
 - Take note of the Convert Units scaling (Here it's `1M/Unit` but it can also be `1cm/Unit`)
 
-![UnityImportScale](/archive/latest/img/UnityImportScale.png)
+![UnityImportScale](/archive/legacy/img/UnityImportScale.png)
 
 - In the Blender Export window take the appropriate export scaling `1M/Unit = FBX All` & `1cm/Unit = All Local`
 
-![BlenderApplyScaling](/archive/latest/img/BlenderApplyScaling.png)
+![BlenderApplyScaling](/archive/legacy/img/BlenderApplyScaling.png)
 
 - Press `Export FBX`
 
@@ -177,7 +177,7 @@ Same steps as before
 - Under the `Per-Muscle Settings` group click on `Head` and develop the following: `Eye Down-Up`, `Eye In-Out`, `Eye Down-Up`, `Eye In-Out`
 - Take a screenshot to remember the settings
 
-![MusclesSettings](/archive/latest/img/MusclesSettings.png)
+![MusclesSettings](/archive/legacy/img/MusclesSettings.png)
 
 - Press `Done`
 
@@ -197,7 +197,7 @@ Same steps as before
 
 - Once you are done click the `done` button and clikc `apply` on the pop up that appears
 
-![InspectorsSideBySide](/archive/latest/img/InspectorsSideBySide.png)
+![InspectorsSideBySide](/archive/legacy/img/InspectorsSideBySide.png)
 
 - Select your prefab
 
@@ -205,7 +205,7 @@ Same steps as before
 
 - Click on the Additive animation controller on the FT prefab inspector
 
-![AnimationControllerHighlight](/archive/latest/img/AnimationControllerHighlight.png)
+![AnimationControllerHighlight](/archive/legacy/img/AnimationControllerHighlight.png)
 
 - Drag and drop the highlighted animation controller into the additive slot on your prefab
 
@@ -239,7 +239,7 @@ Double check that your animator follows the following:
 - Click `Manage Project`
 - Search for VRCFury
 - Click the `+` Button
-  ![AddVRCFurry](/archive/latest/img/AddVRCFurry.png)
+  ![AddVRCFurry](/archive/legacy/img/AddVRCFurry.png)
 - Go back to Unity
 - Right click on your avatar
 - Click on `Create Empty`
@@ -247,7 +247,7 @@ Double check that your animator follows the following:
 - Click the `Add Component` Button
 - Search for `Full Controller`
 
-  ![SearchFullController](/archive/latest/img/SearchFullController.png)
+  ![SearchFullController](/archive/legacy/img/SearchFullController.png)
 
 - Click on the text `Full Controller (VRCFury)` to add the component
 
@@ -272,7 +272,7 @@ Double check that your animator follows the following:
 
 - This is what it should look like:
 
-![VRCFuryComponentFilled](/archive/latest/img/VRCFuryComponentFilled.png)
+![VRCFuryComponentFilled](/archive/legacy/img/VRCFuryComponentFilled.png)
 </details>
 
 ### Manual
@@ -282,13 +282,13 @@ Double check that your animator follows the following:
 
 - Make sure you have `Avatars 3.0 Manager` added to your project's packages
 
-  ![AddAV3Manager](/archive/latest/img/AddAV3Manager.png)
+  ![AddAV3Manager](/archive/legacy/img/AddAV3Manager.png)
 
 #### FX
 
 - Open your animator by selecting your avatar scrolling to `playable layers` and double on the item next to `FX`
 
-  ![SelectFX](/archive/latest/img/SelectFX.png)
+  ![SelectFX](/archive/legacy/img/SelectFX.png)
 
 - Duplicate it by selecting it and pressing `Ctrl`+`D`
 
@@ -296,11 +296,11 @@ Double check that your animator follows the following:
 
   - To do that you'll need to compare what you added on top of your FX controller by opening your animation controller and the default one
 
-    ![FXControllerDiff](/archive/latest/img/FXControllerDiff.png)
+    ![FXControllerDiff](/archive/legacy/img/FXControllerDiff.png)
 
     > Here for exemple only the `DressBand` layer has been added
 
-    ![FXControllerPostDeletion](/archive/latest/img/FXControllerPostDeletion.png)
+    ![FXControllerPostDeletion](/archive/legacy/img/FXControllerPostDeletion.png)
 
     > This is what mine looks like after deleting the rest of the layers
 
@@ -312,17 +312,17 @@ Make sure that you don't have any states that sets the `Eyes & Eyelids` section 
 
 - Open The AV3 Emulator window
 
-  ![OpenAV3MWindow](/archive/latest/img/OpenAV3MWindow.png)
+  ![OpenAV3MWindow](/archive/legacy/img/OpenAV3MWindow.png)
 
 - Drag and drop your avatar in the avatar slot
 
 - Click FX
 
-![AV3MWindowFXClick](/archive/latest/img/AV3MWindowFXClick.png)
+![AV3MWindowFXClick](/archive/legacy/img/AV3MWindowFXClick.png)
 
 - Scroll down to the bottom
 
-  ![AV3MWindowFXScrolledDown](/archive/latest/img/AV3MWindowFXScrolledDown.png)
+  ![AV3MWindowFXScrolledDown](/archive/legacy/img/AV3MWindowFXScrolledDown.png)
 
 - Click `Add Controller to merge`
 
@@ -330,7 +330,7 @@ Make sure that you don't have any states that sets the `Eyes & Eyelids` section 
 
 - Click `Clear all suffixes`
 
-  ![AV3MClearAllSuffixes](/archive/latest/img/AV3MClearAllSufixes.png)
+  ![AV3MClearAllSuffixes](/archive/legacy/img/AV3MClearAllSufixes.png)
 
 - Click `Merge on copy`
 
@@ -344,7 +344,7 @@ Make sure that you don't have any states that sets the `Eyes & Eyelids` section 
 - Drag and drop your avatar
 - Click on the parameters tab
 
-![AV3MParametersTab](/archive/latest/img/AV3MParametersTab.png)
+![AV3MParametersTab](/archive/legacy/img/AV3MParametersTab.png)
 
 - Add your isolated parameters
 - Click `Copy parameters`
@@ -354,7 +354,7 @@ Make sure that you don't have any states that sets the `Eyes & Eyelids` section 
 - Select your existing menu by double clicking the item next to menu under the expression dropdown of the avatar descriptor
 - Click the `+` button
 
-![MenuAddButton](/archive/latest/img/MenuAddButton.png)
+![MenuAddButton](/archive/legacy/img/MenuAddButton.png)
 
 - Rename the menu to `FT`
 
@@ -364,7 +364,7 @@ Make sure that you don't have any states that sets the `Eyes & Eyelids` section 
 
 - Click the little target next to sub menu and search for `simple` and assign the simple sub menu
 
-![MenuCompleted](/archive/latest/img/MenuCompleated.png)
+![MenuCompleted](/archive/legacy/img/MenuCompleated.png)
 
 </details>
 
@@ -372,4 +372,4 @@ Make sure that you don't have any states that sets the `Eyes & Eyelids` section 
 
 You should now be ready to upload your custom avatar with my face tracking to VRChat, if you're running into issues I am avaliable trough Booth DMs By clicking the mail icon on [my Booth page](https://hashedits.booth.pm/)
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)

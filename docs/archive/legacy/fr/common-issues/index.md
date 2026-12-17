@@ -4,7 +4,7 @@
 
 Si la version spécifique de l'add-on n'est plus disponible, veuillez me contacter via les messages privés de Booth en cliquant sur l'icone de lettre sur [ma page Booth](https://hashedits.booth.pm/)
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)
 
 Je ferai de mon mieux pour fournir une mise à jour afin de maintenir la compatibilité le plus vite possible.
 
@@ -18,9 +18,9 @@ Vous devez d'abord trouver le fichier FBX principal qui contient la tête de vot
 Pour ce faire :
 
 - Sélectionnez-le dans la hiérarchie de votre scène en cliquant dessus avec le bouton gauche de la souris :
-  ![UnitySelectPrefab](/archive/latest/img/UnitySelectPrefab.png)
+  ![UnitySelectPrefab](/archive/legacy/img/UnitySelectPrefab.png)
 - Allez dans l'onglet Inspecteur (par défaut, à gauche).
-  ![UnityInspectorTab](/archive/latest/img/UnityInspectorTab.png)
+  ![UnityInspectorTab](/archive/legacy/img/UnityInspectorTab.png)
 - Cliquez sur le composant Armature de l'avatar (la petite icône verte représentant une personne).
 
 - Cela fera apparaître le fichier dans l'explorateur de fichiers Unity
@@ -53,18 +53,18 @@ Pour ce faire :
 - Cliquez sur `Import`.
 - Cliquez sur `FBX`
 
-  ![BlenderFBXImport](/archive/latest/img/BlenderFBXImport.png)
+  ![BlenderFBXImport](/archive/legacy/img/BlenderFBXImport.png)
 
 - Sélectionnez l'emplacement de votre modèle personnalisé.
 
-  ![BlenderImportFBXFile](/archive/latest/img/BlenderImportFBXFile.png)
+  ![BlenderImportFBXFile](/archive/legacy/img/BlenderImportFBXFile.png)
 
 - Appuyez sur le bouton `Import FBX` en bas à gauche de la fenêtre.
 
 Votre modèle personnalisé devrait maintenant être dans Blender !
 N'hésitez pas à l'enregistrer dans un endroit sûr en appuyant sur `Ctrl` + `S` pour enregistrer votre progression.
 
-![CustomFBXImported](/archive/latest/img/BlenderCustomFBXImported.png)
+![CustomFBXImported](/archive/legacy/img/BlenderCustomFBXImported.png)
 
 ### Générez un mélange de vos blendshapes.
 
@@ -76,38 +76,38 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Recherchez `Editor Patcher` et cliquez sur l'icône `+` pour l'ajouter à vos dépôts.
 
-![AddEditorPatcher](/archive/latest/img/AddEditorPatcher.png)
+![AddEditorPatcher](/archive/legacy/img/AddEditorPatcher.png)
 
 - Sélectionnez le mesh de votre visage sur votre avatar (ici, il s'appelle `Body`)
 
-![SelectFaceMesh](/archive/latest/img/SelectFaceMesh.png)
+![SelectFaceMesh](/archive/legacy/img/SelectFaceMesh.png)
 
 - Développez la section `Blendshapes`
 
 - Appuyez sur le petit `0` à côté de la barre de recherche pour n'afficher que les blendshapes qui ne sont pas égales à zéro
 
-![CustomShapeMixUnity](/archive/latest/img/CustomShapeMixUnity.png)
+![CustomShapeMixUnity](/archive/legacy/img/CustomShapeMixUnity.png)
 
 - Sélectionnez le mesh de votre visage dans Blender en cliquant simplement dessus du viewport
 
-- Pour sélectionner la valeur dans Blender, allez dans l'onglet des propriétés des données (3 points verts reliés entre eux) ![DataPropertiesIcon](/archive/latest/img/DataPropertiesIcon.png)
+- Pour sélectionner la valeur dans Blender, allez dans l'onglet des propriétés des données (3 points verts reliés entre eux) ![DataPropertiesIcon](/archive/legacy/img/DataPropertiesIcon.png)
 
 - Développez le menu ShapeKeys
 - Cliquez sur la flèche de recherche juste au-dessus de la case à cocher `Relative`
 
-  ![ShapeKeyMenu](/archive/latest/img/ShapeKeyMenu.png)
+  ![ShapeKeyMenu](/archive/legacy/img/ShapeKeyMenu.png)
 
 - Recherchez les mêmes blendshapes que vous avez personnalisés dans Unity (dans mon cas, il s'agit de `browDownAngryRight` et `browDownAngryLeft`)
 
 - Définissez-les sur les mêmes valeurs (attention, les shapekeys de Blender vont de 0 à 1, tandis que ceux de Unity vont de 0 à 100)
 
-  ![ShapeKeysMenuBlendShapesSet](/archive/latest/img/ShapeKeysMenuBlendShapesSet.png)
+  ![ShapeKeysMenuBlendShapesSet](/archive/legacy/img/ShapeKeysMenuBlendShapesSet.png)
 
 - Cliquez sur la petite flèche vers le bas sous le bouton `-`.
 
 - Cliquez sur `New Shape from mix`.
 
-  ![ShapeKeyMenuMix](/archive/latest/img/ShapeKeyMenuMix.png)
+  ![ShapeKeyMenuMix](/archive/legacy/img/ShapeKeyMenuMix.png)
 
 - Appuyez sur le petit `X` près de la barre de recherche et faites défiler vers le bas de la liste pour réinitialiser votre recherche.
 
@@ -115,7 +115,7 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Faites défiler vers le bas jusqu'à `Copy the name of your shapekey Mix` (vous pouvez double-cliquer sur le nom pour sélectionner le texte) (dans mon cas, c'est `Key 241`).
 
-  ![ShapeKeyMixCreated](/archive/latest/img/ShapeKeyMixCreated.png)
+  ![ShapeKeyMixCreated](/archive/legacy/img/ShapeKeyMixCreated.png)
 
 ### Application de la correction
 
@@ -123,17 +123,17 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Cliquez sur le Gizmo `Y-` ou appuyez sur `Numpad 1` pour que l'avatar regarde vers l'avant
 
-  ![Y-Gizmo](/archive/latest/img/Y-Gizmo.png)
+  ![Y-Gizmo](/archive/legacy/img/Y-Gizmo.png)
 
 - Passez en mode édition en appuyant sur la touche `Tab` tout en plaçant votre souris sur le point de vue.
 
 - Cliquez sur le bouton `Xray Mode` situé dans le coin supérieur droit de votre point de vue.
 
-![XrayMode](/archive/latest/img/XrayMode.png)
+![XrayMode](/archive/legacy/img/XrayMode.png)
 
 - Sélectionnez approximativement le côté droit de votre visage.
 
-![RightSideSelection.png](/archive/latest/img/RightSideSelection.png)
+![RightSideSelection.png](/archive/legacy/img/RightSideSelection.png)
 
 - Sélectionnez la ShapeKey `EyeClosedRight`
 
@@ -141,11 +141,11 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Sélectionnez `Blend from Shape`
 
-  ![BlendFromShape](/archive/latest/img/BlendFromShape.png)
+  ![BlendFromShape](/archive/legacy/img/BlendFromShape.png)
 
 - Cliquez sur la petite flèche pour développer le menu `Blend from Shape`
 
-  ![BlendFromShapeMenu](/archive/latest/img/BlendFromShapeMenu.png)
+  ![BlendFromShapeMenu](/archive/legacy/img/BlendFromShapeMenu.png)
 
 - Collez le nom de votre mélange personnalisé (`Key 241` pour moi)
 
@@ -153,7 +153,7 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Définissez un poids (weight) de `-1`
 
-  ![BlendFromShapeCompleted](/archive/latest/img/BlendFromShapeCompleted.png)
+  ![BlendFromShapeCompleted](/archive/legacy/img/BlendFromShapeCompleted.png)
 
   > Voici à quoi cela devrait ressembler.
 
@@ -161,7 +161,7 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Sélectionnez approximativement le côté gauche de votre visage.
 
-  ![LeftSideSelection](/archive/latest/img/LeftSideSelction.png)
+  ![LeftSideSelection](/archive/legacy/img/LeftSideSelction.png)
 
 - Répétez le processus en sélectionnant `EyeClosedLeft`.
 
@@ -172,7 +172,7 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 - Cliquez sur `Export`.
 - Cliquez sur `FBX`.
 
-![BlenderFBXExport](/archive/latest/img/BlenderFBXExport.png)
+![BlenderFBXExport](/archive/legacy/img/BlenderFBXExport.png)
 
 - Sélectionnez l'emplacement de votre modèle personnalisé.
 
@@ -186,11 +186,11 @@ De retour dans Unity, notez votre mélange de blendshapes et reproduisez-le dans
 
 - Notez l'échelle de conversion des unités (ici, il s'agit de `1M/Unit`, mais cela peut également être `1cm/Unit`).
 
-![UnityImportScale](/archive/latest/img/UnityImportScale.png)
+![UnityImportScale](/archive/legacy/img/UnityImportScale.png)
 
 - Dans la fenêtre "Export" de Blender, sélectionnez l'échelle d'exportation appropriée `1M/Unit = FBX All` et `1cm/Unit = All Local`
 
-![BlenderApplyScaling](/archive/latest/img/BlenderApplyScaling.png)
+![BlenderApplyScaling](/archive/legacy/img/BlenderApplyScaling.png)
 
 - Appuyez sur `Export FBX`
 
@@ -249,13 +249,13 @@ Cependant vous pouvez le fixer vous même en suivant ces étapes:
 
 - Va dans la page `Tracking Settings`de VRCFT's (c'est le petit crayon sur la partie gauche de l'app)
 
-![VRCFTTrackingSettingsFind](/archive/latest/img/VRCFTTrackingSettingsFind.png)
+![VRCFTTrackingSettingsFind](/archive/legacy/img/VRCFTTrackingSettingsFind.png)
 
 - Ensuite active les `Parameter Adjustment` en cliquant sur la bascule et développe la liste des paramètres en cliquant sur la petite fleche à droite sur la même ligne
 
-![VRCFTTRackingSettingsEnable](/archive/latest/img/VRCFTTRackingSettingsEnable.png)
+![VRCFTTRackingSettingsEnable](/archive/legacy/img/VRCFTTRackingSettingsEnable.png)
 
 
 - Et enfin fait glisser la partie du slider la plus proche de 0 sur la ligne correspondant à l'expression `Nose Sneer` j'usqu'a ce que ta tête reviennes à une expression neutre
 
-![VRCFTTRackingSettingsNoseSneerDeadZone](/archive/latest/img/VRCFTTRackingSettingsNoseSneerDeadZone.png)
+![VRCFTTRackingSettingsNoseSneerDeadZone](/archive/legacy/img/VRCFTTRackingSettingsNoseSneerDeadZone.png)

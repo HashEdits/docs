@@ -11,10 +11,10 @@ hero:
   actions:
     - theme: brand
       text: インスタルする
-      link: /ja/next/setup
+      link: /ja/latest/setup
     - theme: alt
       text: カスタムアバターへ適用する
-      link: /ja/next/customisation/apply-to-custom-avatar
+      link: /ja/latest/customisation/apply-to-custom-avatar
 
 features:
   - title: 業界標準を超えるクオリティ

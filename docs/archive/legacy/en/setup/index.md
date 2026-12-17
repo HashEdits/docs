@@ -14,7 +14,7 @@ Download that off of Booth as well.
 
 If the specific avatar package version is not available anymore please contact me trough Booth DMs By clicking the mail icon on [my Booth page](https://hashedits.booth.pm/)
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)
 
 ## Open Unity
 
@@ -38,19 +38,19 @@ Click `Import` on the window that pops up
 
 - Go at the top of your Unity window and click on `Tools`->`Hash`->`AvatarName`
 
-![PatchingWindow](/archive/latest/img/SummonPatchingWindow.png)
+![PatchingWindow](/archive/legacy/img/SummonPatchingWindow.png)
 
 > Some will have multiple options for different prefabs, you're free to do the one you want or all of them
 
 - Click the `Patch` button on the window that opens
 
-![alt text](/archive/latest/img/PatcherWindow.png)
+![alt text](/archive/legacy/img/PatcherWindow.png)
 
 ## Place prefab in your scene
 
 - Navigate to `Assets`/`Hash's_Things`/`AvatarName`/`prefab`
 
-![PrefabSelection](/archive/latest/img/PrefabSelection.png)
+![PrefabSelection](/archive/legacy/img/PrefabSelection.png)
 
 - Drag and drop the prefab you wish to use in your scene
 

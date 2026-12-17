@@ -13,9 +13,9 @@
 手順は以下の通りです：
 
 - シーン階層で対象を左クリックして選択します
-  ![UnitySelectPrefab](/archive/latest/img/UnitySelectPrefab.png)
+  ![UnitySelectPrefab](/archive/legacy/img/UnitySelectPrefab.png)
 - インスペクタータブを開きます（デフォルトでは左側）
-  ![UnityInspectorTab](/archive/latest/img/UnityInspectorTab.png)
+  ![UnityInspectorTab](/archive/legacy/img/UnityInspectorTab.png)
 - アバターのアーマチュアコンポーネント（緑色の人型アイコン）をクリックします
 
 - Unity のファイルエクスプローラー上で該当ファイルが表示されます
@@ -48,18 +48,18 @@
 - `Import` をクリックします
 - `FBX` をクリックします
 
-![BlenderFBXImport](/archive/latest/img/BlenderFBXImport.png)
+![BlenderFBXImport](/archive/legacy/img/BlenderFBXImport.png)
 
 - カスタムモデルの保存場所を選択します
 
-![BlenderImportFBXFile](/archive/latest/img/BlenderImportFBXFile.png)
+![BlenderImportFBXFile](/archive/legacy/img/BlenderImportFBXFile.png)
 
 - 左下の `Import FBX` ボタンをクリックします
 
 これでカスタムモデルが Blender に読み込まれます。
 `Ctrl` + `S` を押して、安全な場所に保存しておくことをおすすめします :)
 
-![CustomFBXImported](/archive/latest/img/BlenderCustomFBXImported.png)
+![CustomFBXImported](/archive/legacy/img/BlenderCustomFBXImported.png)
 
 ### フェイストラッキングモデルをインポートする
 
@@ -74,25 +74,25 @@
 
 - 右下の Import FBX ボタンをクリックします
 
-![BlenderFTFBXImported](/archive/latest/img/BlenderFTFBXImported.png)
+![BlenderFTFBXImported](/archive/legacy/img/BlenderFTFBXImported.png)
 
 ### マテリアルを一致させる
 
 - `Armature.001` の下を展開し、フェイストラッキング用の頭部メッシュ（通常 `Body.001`）を選択します
 
-- マテリアルタブを選択します ![MaterialsTabIcon](/archive/latest/img/MaterialsTabIcon.png)
+- マテリアルタブを選択します ![MaterialsTabIcon](/archive/legacy/img/MaterialsTabIcon.png)
 
 - 黒いマテリアルアイコンをクリックして、現在のマテリアルを変更します
 
-![BrowseMaterials](/archive/latest/img/BrowseMaterials.png)
+![BrowseMaterials](/archive/legacy/img/BrowseMaterials.png)
 
 - 名前の末尾に `.001` が付いていないマテリアルを選択します
 
-![SelectMatWo.001](/archive/latest/img/SelectMatWo.001.png)
+![SelectMatWo.001](/archive/legacy/img/SelectMatWo.001.png)
 
 - 下に表示されるマテリアルを選択します
 
-![SelectMaterialBellow](/archive/latest/img/SelectMaterialBellow.png)
+![SelectMaterialBellow](/archive/legacy/img/SelectMaterialBellow.png)
 
 - 残りのマテリアルについても同様に行います
 
@@ -100,11 +100,11 @@
 
 - `Armature.001` の下を展開し、フェイストラッキング頭部メッシュ（通常 `Body.001`）を選択します
 
-- モディファイアタブを選択します ![ModifiersTabIcon](/archive/latest/img/ModifiersTabIcon.png)
+- モディファイアタブを選択します ![ModifiersTabIcon](/archive/legacy/img/ModifiersTabIcon.png)
 
 - `Object` フィールドをクリックします
 
-![ObjectField](/archive/latest/img/ObjectField.png)
+![ObjectField](/archive/legacy/img/ObjectField.png)
 
 - `Armature` を選択します
 
@@ -146,7 +146,7 @@
 - `Export` をクリックします
 - `FBX` をクリックします
 
-![BlenderFBXExport](/archive/latest/img/BlenderFBXExport.png)
+![BlenderFBXExport](/archive/legacy/img/BlenderFBXExport.png)
 
 - カスタムモデルの保存場所を選択します
 
@@ -160,11 +160,11 @@
 
 - `Convert Units` のスケール値をメモします（例：`1M/Unit` または `1cm/Unit`）
 
-![UnityImportScale](/archive/latest/img/UnityImportScale.png)
+![UnityImportScale](/archive/legacy/img/UnityImportScale.png)
 
 - Blender のエクスポート設定で対応するスケールを選択します `1M/Unit = FBX All` & `1cm/Unit = All Local`
 
-![BlenderApplyScaling](/archive/latest/img/BlenderApplyScaling.png)
+![BlenderApplyScaling](/archive/legacy/img/BlenderApplyScaling.png)
 
 - `Export FBX` をクリックします
 
@@ -178,7 +178,7 @@
 - `Per-Muscle Settings` 内の `Head` を展開し、以下を表示します： `Eye Down-Up`, `Eye In-Out`, `Eye Down-Up`, `Eye In-Out`
 - 設定を忘れないようスクリーンショットを撮ります
 
-![MusclesSettings](/archive/latest/img/MusclesSettings.png)
+![MusclesSettings](/archive/legacy/img/MusclesSettings.png)
 
 - `Done` をクリックします
 
@@ -198,7 +198,7 @@
 
 - 設定が完了したら `Done` をクリックし、ポップアップで `Apply` をクリックします
 
-![InspectorsSideBySide](/archive/latest/img/InspectorsSideBySide.png)
+![InspectorsSideBySide](/archive/legacy/img/InspectorsSideBySide.png)
 
 - 自分のプレハブを選択します
 
@@ -206,7 +206,7 @@
 
 - FT プレハブ側の `Additive` アニメーションコントローラーをクリックします
 
-![AnimationControllerHighlight](/archive/latest/img/AnimationControllerHighlight.png)
+![AnimationControllerHighlight](/archive/legacy/img/AnimationControllerHighlight.png)
 
 - それを自分のプレハブの Additive スロットにドラッグ＆ドロップします
 
@@ -240,7 +240,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 - `Manage Project` をクリック
 - VRCFury を検索
 - `+` をクリック
-  ![AddVRCFurry](/archive/latest/img/AddVRCFurry.png)
+  ![AddVRCFurry](/archive/legacy/img/AddVRCFurry.png)
 - Unity に戻る
 - アバターを右クリック
 - `Create Empty` をクリック
@@ -248,7 +248,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 - `Add Component` をクリック
 - `Full Controller` を検索
 
-![SearchFullController](/archive/latest/img/SearchFullController.png)
+![SearchFullController](/archive/legacy/img/SearchFullController.png)
 
 - `Full Controller (VRCFury)` を追加
 
@@ -273,7 +273,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
 これがそのように見えるはずです:
 
-![VRCFuryComponentFilled](/archive/latest/img/VRCFuryComponentFilled.png)
+![VRCFuryComponentFilled](/archive/legacy/img/VRCFuryComponentFilled.png)
 </details>
 
 ### 手動設定
@@ -283,13 +283,13 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
 - プロジェクトに `Avatars 3.0 Manager` が追加されていることを確認
 
-![AddAV3Manager](/archive/latest/img/AddAV3Manager.png)
+![AddAV3Manager](/archive/legacy/img/AddAV3Manager.png)
 
 #### FX
 
 - アバターを選択し、`Playable Layers` -> `FX` の横をダブルクリック
 
-    ![SelectFX](/archive/latest/img/SelectFX.png)
+    ![SelectFX](/archive/legacy/img/SelectFX.png)
 
 - `Ctrl` + `D` で複製
 
@@ -297,11 +297,11 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
     - そのためには、アニメーションコントローラーとデフォルトのコントローラーを開いて、FXコントローラーの上に追加した内容を比較する必要があります。
 
-        ![FXControllerDiff](/archive/latest/img/FXControllerDiff.png)
+        ![FXControllerDiff](/archive/legacy/img/FXControllerDiff.png)
 
         > ここでは例として、`DressBand`レイヤーのみが追加されています。
 
-        ![FXControllerPostDeletion](/archive/latest/img/FXControllerPostDeletion.png)
+        ![FXControllerPostDeletion](/archive/legacy/img/FXControllerPostDeletion.png)
 
         > 残りのレイヤーを削除した後の私の作品はこんな感じです。
 
@@ -313,17 +313,17 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
 - AV3 Emulator ウィンドウを開きます
 
-  ![OpenAV3MWindow](/archive/latest/img/OpenAV3MWindow.png)
+  ![OpenAV3MWindow](/archive/legacy/img/OpenAV3MWindow.png)
 
 - アバターをアバタースロットにドラッグ＆ドロップします
 
 - `FX` をクリックします
 
-![AV3MWindowFXClick](/archive/latest/img/AV3MWindowFXClick.png)
+![AV3MWindowFXClick](/archive/legacy/img/AV3MWindowFXClick.png)
 
 - 一番下までスクロールします
 
-  ![AV3MWindowFXScrolledDown](/archive/latest/img/AV3MWindowFXScrolledDown.png)
+  ![AV3MWindowFXScrolledDown](/archive/legacy/img/AV3MWindowFXScrolledDown.png)
 
 - `Add Controller to merge` をクリックします
 
@@ -331,7 +331,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
 - `Clear all suffixes` をクリックします
 
-  ![AV3MClearAllSuffixes](/archive/latest/img/AV3MClearAllSufixes.png)
+  ![AV3MClearAllSuffixes](/archive/legacy/img/AV3MClearAllSufixes.png)
 
 - `Merge on copy` をクリックします
 
@@ -345,7 +345,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 - アバターをドラッグ＆ドロップします
 - `Parameters` タブをクリックします
 
-![AV3MParametersTab](/archive/latest/img/AV3MParametersTab.png)
+![AV3MParametersTab](/archive/legacy/img/AV3MParametersTab.png)
 
 - 分離したパラメータを追加します
 - `Copy parameters` をクリックします
@@ -355,7 +355,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 - アバターディスクリプターの Expression ドロップダウン内にある Menu の横の項目をダブルクリックし、既存のメニューを選択します
 - `+` ボタンをクリックします
 
-![MenuAddButton](/archive/latest/img/MenuAddButton.png)
+![MenuAddButton](/archive/legacy/img/MenuAddButton.png)
 
 - メニュー名を `FT` に変更します
 
@@ -365,7 +365,7 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
 - サブメニュー横の小さなターゲットをクリックし、`simple` を検索してシンプルなサブメニューを割り当てます
 
-![MenuCompleted](/archive/latest/img/MenuCompleated.png)
+![MenuCompleted](/archive/legacy/img/MenuCompleated.png)
 
 </details>
 
@@ -373,4 +373,4 @@ Modular Avatar は、VRC レイヤードライバの ID 順を変更してしま
 
 これで、フェイストラッキング付きのカスタムアバターを VRChat にアップロードする準備が整いました。問題が発生した場合は、[私の Booth ページ](https://hashedits.booth.pm/) のメールアイコンから Booth DM にてご連絡ください。
 
-![SendMessageButton](/archive/latest/img/SendMessageButton.png)
+![SendMessageButton](/archive/legacy/img/SendMessageButton.png)

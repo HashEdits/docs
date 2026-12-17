@@ -11,7 +11,7 @@ export default defineVersionedConfig({
   appearance: "force-dark",
 
   versionsConfig: {
-    current: 'next',
+    current: 'latest',
     latest: 'latest',
     versionSwitcher: false
   },

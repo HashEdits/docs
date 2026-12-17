@@ -10,7 +10,7 @@ Glissez-déposez votre ou vos avatar(s) dans l'explorateur de fichiers Unity et 
 
 Faites click droit sur votre prefab, clickez `Export Package ...` puis sur `Export` dans la nouvelle fenêtre qui apparait
 
-![PatchingWindow](/archive/latest/img/ExportAsUnityPackage.gif)
+![PatchingWindow](/archive/legacy/img/ExportAsUnityPackage.gif)
 
 ## Supprimer le fbx
 
@@ -29,13 +29,13 @@ Glissez et déposer le UnityPackage que vous avez télécharger depuis Booth out
 
 - Allez en haut de votre fenêtre Unity et cliquez sur `Tools`->`Hash`->`AvatarName`.
 
-![PatchingWindow](/archive/latest/img/SummonPatchingWindow.png)
+![PatchingWindow](/archive/legacy/img/SummonPatchingWindow.png)
 
 > Certains auront plusieurs options pour différents prefabs, vous êtes libre de choisir celle que vous voulez ou de toutes les ouvrires.
 
 - Cliquez sur le bouton `Patch` dans la fenêtre qui s'ouvre.
 
-![alt text](/archive/latest/img/PatcherWindow.png)
+![alt text](/archive/legacy/img/PatcherWindow.png)
 
 ## Assurez-vous d'utiliser les mêmes contrôleurs d'animation que le prefab FT de base.
 
